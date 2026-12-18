@@ -1,7 +1,7 @@
 # A common lib is not catalog software: no WarpEngine marker, nothing is published.
 # Tag a release (vX.Y.Z, the same as VERSION) only on a green pipeline.
 when:
-  - event: [push, tag, pull_request]
+  - event: [push, tag, pull_request, manual]
 
 steps:
   - name: core-ttg
